@@ -1,0 +1,11 @@
+{
+    "name": "个人记账本",
+    "short_name": "记账本",
+    "description": "简单易用的个人记账应用",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#667eea",
+    "theme_color": "#667eea",
+    "orientation": "portrait",
+    "icons": []
+}
